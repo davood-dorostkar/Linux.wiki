@@ -1,0 +1,18 @@
+remove audio from file:
+```
+ffmpeg -i 1.mp4 -c copy  -an out.mp4
+```
+
+speed up/down:
+```
+ffmpeg -i 1.mp4 -filter:v "setpts=PTS/10" output.mp4
+```
+concat file from file list:
+```
+ffmpeg -f concat -safe 0 -i list.txt -c copy output.mp4
+```
+content of list .txt:
+```
+file '/home/davood/Desktop/video/out.mp4'
+file '/home/davood/Desktop/video/out2.mp4'
+```
