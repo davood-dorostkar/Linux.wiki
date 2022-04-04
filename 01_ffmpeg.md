@@ -18,3 +18,23 @@ content of list .txt:
 file '/home/davood/Desktop/video/out.mp4'
 file '/home/davood/Desktop/video/out2.mp4'
 ```
+remove extra text:
+```
+ffmpeg -hide_banner ...
+```
+use cuda:
+```
+ffmpeg -hwaccel cuda ...
+```
+just copy audio:
+```
+ffmpeg -c:a copy ...
+```
+change dimension:
+```
+ffmpeg -i input.mp4 -s 1920x1080 output.mp4
+```
+change frame rate:
+```
+ffmpeg -i input.mp4 -r 25 output.mp4
+```
