@@ -38,3 +38,4 @@ change frame rate:
 ```
 ffmpeg -i input.mp4 -r 25 output.mp4
 ```
+[reference](https://opensource.com/article/17/6/ffmpeg-convert-media-file-formats)
