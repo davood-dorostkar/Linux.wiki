@@ -38,4 +38,14 @@ change frame rate:
 ```
 ffmpeg -i input.mp4 -r 25 output.mp4
 ```
+rotation:
+```
+ffmpeg -i in.mov -vf "transpose=1" out.mov
+```
+```
+0 = 90CounterCLockwise and Vertical Flip (default)
+1 = 90Clockwise
+2 = 90CounterClockwise
+3 = 90Clockwise and Vertical Flip
+```
 [reference](https://opensource.com/article/17/6/ffmpeg-convert-media-file-formats)
