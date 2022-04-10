@@ -49,3 +49,4 @@ ffmpeg -i in.mov -vf "transpose=1" out.mov
 3 = 90Clockwise and Vertical Flip
 ```
 [reference](https://opensource.com/article/17/6/ffmpeg-convert-media-file-formats)
+[reference on presets and encoding](https://trac.ffmpeg.org/wiki/Encode/H.264)
