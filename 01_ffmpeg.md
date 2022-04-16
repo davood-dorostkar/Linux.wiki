@@ -1,10 +1,12 @@
 [Example code](https://github.com/davood-dorostkar/Linux/blob/main/convert.sh)
-
+### Typical video conversion command:
+```
+ffmpeg -hide_banner -hwaccel cuda -i input.webm -c:a aac -b:a 128k -c:v libx264 -s 1920x1080 -r 25 output.mp4
+```
 ### remove audio from file:
 ```
 ffmpeg -i 1.mp4 -c copy  -an out.mp4
 ```
-
 ### speed up/down:
 ```
 ffmpeg -i 1.mp4 -filter:v "setpts=PTS/10" output.mp4
@@ -37,6 +39,10 @@ ffmpeg -c:v copy ...
 ### set audio container to AAC and bitrate to 128k:
 ```
 ffmpeg -i input.mp4 -c:v copy -c:a libfdk_aac -b:a 128k output.mp4
+```
+it might not work in windows, so use built-in AAC:
+```
+... -c:a aac ...
 ```
 ### set video container to H.264 and bitrate to 1MB/s:
 ```
