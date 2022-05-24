@@ -1,3 +1,8 @@
+## List of devices
+### hard drives
+```
+df -h
+```
 ## CPU Temperature
 ```
 sudo apt install lm-sensors
