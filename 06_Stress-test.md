@@ -4,7 +4,5 @@ sudo apt-get install stress
 ```
 ## Test
 ```
-uptime
-sudo stress --cpu 4 --io 3 --vm 2 --vm-bytes 256M --timeout 20s 
-uptime
+uptime && sudo stress --cpu 4 --io 3 --vm 2 --vm-bytes 256M --timeout 20s && uptime
 ```
