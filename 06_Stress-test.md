@@ -12,3 +12,5 @@ sudo apt install glmark2
 glmark2
 ```
 [other testers](https://www.maketecheasier.com/stress-test-graphics-card-linux/)
+## GUI tester
+[app](https://ubunlog.com/en/gtkstresstesting-realiza-pruebas-de-estres/)
