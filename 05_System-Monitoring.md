@@ -1,9 +1,39 @@
-## List of devices
+## Device Info
+[full description](https://www.tomshardware.com/how-to/monitor-cpu-and-ram-in-linux)
+### Brief info of all devices
+```
+sudo lshw -short
+```
+### More detailed info
+```
+sudo lshw
+```
+```
+sudo dmidecode
+```
+### CPU
+```
+cat /proc/cpuinfo
+```
+```
+lscpu
+```
 ### hard drives
 ```
 df -h
 ```
-## CPU Temperature
+### GUI apps
+```
+sudo apt install htop
+htop
+```
+```
+sudo apt install python3-pip
+sudo pip3 install bpytop
+bpytop
+```
+## Temp Monitor
+### CPU 
 install:
 ```
 sudo apt install lm-sensors
@@ -21,17 +51,17 @@ see temperatures:
 ```
 watch -n 1 sensors
 ```
-### with GUI:
+**with GUI:**
 [freon](https://extensions.gnome.org/extension/1180/freon/)
 
 [sensors](https://extensions.gnome.org/extension/82/cpu-temperature-indicator/)
-## HDD temperature
+### HDD 
 ```
 sudo apt install hddtemp
 hddtemp
 sudo hddtemp SATA:/dev/sda
 ```
-## NVMe temperature
+### NVMe 
 ```
 sudo apt install nvme-cli
 sudo nvme list
