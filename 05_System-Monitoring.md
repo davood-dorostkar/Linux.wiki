@@ -43,7 +43,7 @@ check for sensors:
 ```
 sudo sensors-detect
 ```
-update sensros list:
+update sensors list:
 ```
 sudo systemctl restart kmod
 ```
@@ -52,6 +52,7 @@ see temperatures:
 watch -n 1 sensors
 ```
 **with GUI:**
+
 [freon](https://extensions.gnome.org/extension/1180/freon/)
 
 [sensors](https://extensions.gnome.org/extension/82/cpu-temperature-indicator/)
