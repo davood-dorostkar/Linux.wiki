@@ -1,11 +1,13 @@
+### install v2ray
 ```
 sudo apt update
 sudo apt install wget
 bash <(curl -L https://raw.githubusercontent.com/v2fly/fhs-install-v2ray/master/install-release.sh)
 bash <(curl -L https://raw.githubusercontent.com/v2fly/fhs-install-v2ray/master/install-dat-release.sh)
-
 ```
 https://github.com/v2fly/fhs-install-v2ray
+
+### install x-ui and setup
 ```
 wget https://raw.githubusercontent.com/vaxilu/x-ui/master/install.sh
 bash install.sh
@@ -14,6 +16,8 @@ x-ui start
 https://github.com/iranxray/hope/blob/main/install-xui.md
 https://github.com/iranxray/hope/blob/main/create-configs.md
 https://github.com/iranxray/hope/blob/main/create-trojan.md
+
+### setup certificates
 ```
 apt-get install openssl
 openssl req -x509 -newkey rsa:4096 -keyout privkey.pem -out fullchain.pem -sha256 -days 365 -nodes
