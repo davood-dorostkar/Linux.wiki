@@ -28,7 +28,12 @@ echo "$(pwd)/privkey.pem"
 ```
 https://github.com/iranxray/hope/blob/main/create-tsl-certificate.md
 
-
+### start and add to startup
+```
+systemctl enable v2ray
+systemctl start v2ray
+systemctl status v2ray
+```
 
 other:
 
