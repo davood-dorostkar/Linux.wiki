@@ -1,4 +1,4 @@
-## Remove history
+# Remove history
 To remove all history but the creation date and last commit:
 ### get the creation date
 inside current repo check the creation date
