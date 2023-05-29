@@ -40,7 +40,7 @@ git checkout --orphan new-root
 ### make commit
 ```
 git add .
-git commit 'removed repo history'
+git commit -m 'removed repo history'
 ```
 ### change repo creation date
 change the date to your desired date (in the first step)
