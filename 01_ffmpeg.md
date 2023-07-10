@@ -11,6 +11,10 @@ ffmpeg -hide_banner -hwaccel cuda -i multi.mp4 -c:a aac -c:v libx264 -b:v 1000k 
 ```
 ffmpeg -i 1.mp4 -c copy  -an out.mp4
 ```
+### Video to audio
+```
+ffmpeg -i 1.mp4 -vn out.mp3
+```
 ### speed up/down:
 ```
 ffmpeg -i 1.mp4 -filter:v "setpts=PTS/10" output.mp4
