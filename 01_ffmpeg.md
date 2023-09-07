@@ -99,6 +99,11 @@ ffmpeg -i input.mp4 -ss 00:01:00 -t 100 output.mp4
 ```
 ... -qp 0 ...
 ```
+### restict CPU usage
+to use 2 cores:
+```
+- threads 2
+```
 [reference](https://opensource.com/article/17/6/ffmpeg-convert-media-file-formats)
 
 [reference on presets and encoding](https://trac.ffmpeg.org/wiki/Encode/H.264)
