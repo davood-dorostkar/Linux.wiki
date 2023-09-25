@@ -104,6 +104,22 @@ to use 2 cores:
 ```
 - threads 2
 ```
+### Log levels
+```
+ffmpeg -loglevel <LEVEL>
+```
+defaul level is warning. available log levels, from less info to more info:
+```
+Quiet
+Panic
+Fatal 
+Error 
+Warning 
+Info 
+Verbose 
+Debug
+```
+
 [reference](https://opensource.com/article/17/6/ffmpeg-convert-media-file-formats)
 
 [reference on presets and encoding](https://trac.ffmpeg.org/wiki/Encode/H.264)
