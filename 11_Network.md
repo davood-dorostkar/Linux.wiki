@@ -6,7 +6,7 @@ sudo ufw status
 ```
 2. check if port forwarding is successfully enabled:
 
-this must return 1
+> this must return 1
 ```
 cat /proc/sys/net/ipv4/ip_forward
 ```
