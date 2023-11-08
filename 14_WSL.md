@@ -1,38 +1,46 @@
-### install default ubuntu
+## Setup
+- install default ubuntu
 ```
 wsl --install
 ```
-### list online versions
-```
-wsl -l --online
-```
-### list installed versions
-```
-wsl -l -v
-```
-### set as default version
+- set as default version
 ```
 wsl --set-default <Name>
 ```
-### run in home directory
+## Check
+- list online versions
+```
+wsl -l --online
+```
+- list installed versions
+```
+wsl -l -v
+```
+## Start/Stop
+- run in home directory
 ```
 wsl ~
 ```
-### run as a user
+- run as a user
 ```
 wsl -i <user>
 ```
-### stop a distro
+- stop a distro
 ```
 wsl --terminate <Distribution Name>
 ```
-### import and export as .tar
+## Remove
+- uninstall a dirsto
+```
+wsl --unregister <DistributionName>
+```
+## Import/Export
+- import and export as .tar
 ```
 wsl --export <Distribution Name> <FileName>
 wsl --import <Distribution Name> <InstallLocation> <FileName>
 ```
-### uninstall a dirsto
-```
-wsl --unregister <DistributionName>
-```
+## VSCode
+[run vscode in wsl and develop in windows]
+
 [reference](https://learn.microsoft.com/en-us/windows/wsl/basic-commands)
