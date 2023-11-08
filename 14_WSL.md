@@ -41,6 +41,6 @@ wsl --export <Distribution Name> <FileName>
 wsl --import <Distribution Name> <InstallLocation> <FileName>
 ```
 ## VSCode
-[run vscode in wsl and develop in windows]
+[run vscode in wsl and develop in windows](https://code.visualstudio.com/docs/remote/wsl)
 
 [reference](https://learn.microsoft.com/en-us/windows/wsl/basic-commands)
