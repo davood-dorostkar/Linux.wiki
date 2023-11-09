@@ -27,7 +27,11 @@ wsl -i <user>
 ```
 - stop a distro
 ```
-wsl --terminate <Distribution Name>
+wsl -t <Distribution Name>
+```
+- stop all
+```
+wsl --shutdown
 ```
 ## Remove
 - uninstall a dirsto
