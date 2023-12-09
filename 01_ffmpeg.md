@@ -1,11 +1,11 @@
 [Example code](https://github.com/davood-dorostkar/Linux/blob/main/convert.sh)
 ### Typical video conversion command:
 ```
-ffmpeg -hide_banner -hwaccel cuda -i input.webm -c:a aac -b:a 128k -c:v libx264 -s 1920x1080 -r 25 output.mp4
+ffmpeg -hide_banner -loglevel Warning -i input.webm -c:a aac -b:a 128k -c:v libx264 -s 1920x1080 -r 25 output.mp4
 ```
 ### Only reduce size and bitrate:
 ```
-ffmpeg -hide_banner -hwaccel cuda -i multi.mp4 -c:a aac -c:v libx264 -b:v 1000k -s 1280x720 -r 24 output.mp4
+ffmpeg -hide_banner -loglevel Warning -i multi.mp4 -c:a aac -c:v libx264 -b:v 1000k -s 1280x720 -r 24 output.mp4
 ```
 ### remove audio from file:
 ```
