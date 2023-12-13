@@ -109,14 +109,14 @@ ffmpeg -loglevel <LEVEL>
 ```
 defaul level is warning. available log levels, from less info to more info:
 ```
-Quiet
-Panic
-Fatal 
-Error 
-Warning 
-Info 
-Verbose 
-Debug
+quiet
+panic
+fatal 
+error 
+warning 
+info 
+verbose 
+debug
 ```
 
 [reference](https://opensource.com/article/17/6/ffmpeg-convert-media-file-formats)
