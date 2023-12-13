@@ -1,8 +1,10 @@
 [Example code](https://github.com/davood-dorostkar/Linux/blob/main/convert.sh)
 ### Typical video conversion command:
 ```
-ffmpeg -hide_banner -loglevel Warning -i input.webm -c:a aac -b:a 128k -c:v libx264 -b:v 1000k -s 1920x1080 -r 25 output.mp4
-```
+ffmpeg -hide_banner -loglevel Warning -i input.webm \
+-c:a aac -b:a 128k \
+-c:v libx264 -b:v 1000k \
+-s 1920x1080 -r 25 output.mp4
 ```
 ### remove audio from file:
 ```
