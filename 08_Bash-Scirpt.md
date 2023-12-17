@@ -1,3 +1,62 @@
+# Functions
+## Definition
+use either one:
+```
+function_name () {
+  commands
+}
+```
+```
+function_name () { commands; }
+```
+```
+function function_name {
+  commands
+}
+```
+```
+function function_name { commands; }
+```
+## Variable Scopes
+```
+var1='A'
+var2='B'
+
+my_function () {
+  local var1='C'
+  var2='D'
+  echo "Inside function: var1: $var1, var2: $var2"
+}
+```
+## Return Values
+first option:
+```
+my_function () {
+  func_result="some result"
+}
+```
+second option:
+```
+my_function () {
+  local func_result="some result"
+  echo "$func_result"
+}
+```
+return error code:
+```
+my_function () {
+  echo "some result"
+  return 55
+}
+```
+## Pass Arguments
+```
+greeting () {
+  echo "Hello $1"
+}
+
+greeting "Joe"
+```
 ### Check if file/directory exists:
 [link](https://linuxize.com/post/bash-check-if-file-exists/)
 ```
