@@ -19,7 +19,19 @@ deb http://debian.asis.ai/debian bullseye-updates main contrib non-free
 ```
 apt policy <package>
 ```
-### show minimal data
+### show all available packages
+```
+apt list
+```
+### show all installed packages
+```
+apt list --installed
+```
+### Check if package installed
+```
+apt list <package>
+```
+### show minimal info (installed+not installed)
 ```
 apt list -a <package>
 ```
