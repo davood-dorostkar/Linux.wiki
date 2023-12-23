@@ -9,6 +9,14 @@ ssh-keygen -t <algorithm>
 ```
 ssh-keygen -t <algorithm> -f <path>
 ```
+make key with custom comment; comment is by default like `davood@davood-pc`:
+```
+ssh-keygen -C
+```
+change existing key comment:
+```
+ssh-keygen -c
+```
 ## Default paths
 in debian: `~/.ssh/`
 
