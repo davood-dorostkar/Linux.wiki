@@ -11,7 +11,9 @@ ssh-keygen -t <algorithm> -f <path>
 ```
 ## Default paths
 in debian: `~/.ssh/`
+
 in windows: `/c/Users/<USER>/.ssh/`
+
 ## Copy keys to host
 this will add your public key to `~/.ssh/authorized_keys` in the host system.
 ```
