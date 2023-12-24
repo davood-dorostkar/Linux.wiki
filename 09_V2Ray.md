@@ -31,7 +31,7 @@ sudo dpkg -i <filename>
 
 6. check and uncheck the `Tun Mode` box to connect and disconnect.
 
-## Android Client
+# Android Client
 1. download `v2rayNG` app from this [link](https://github.com/2dust/v2rayNG/releases) that is compatible with your phone. in most cases the default architecture works fine, for example: `v2rayNG_1.8.12.apk`
 2. install the app
 3. copy your v2ray link
