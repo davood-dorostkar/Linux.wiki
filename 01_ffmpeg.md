@@ -16,7 +16,7 @@ ffmpeg -i 1.mp4 -vn out.mp3
 ```
 ### speed up/down:
 ```
-ffmpeg -i 1.mp4 -filter:v "setpts=PTS/10" output.mp4
+ffmpeg -i 1.mp4 -vf "setpts=PTS/10" output.mp4
 ```
 ### concat file from file list:
 ```
@@ -97,6 +97,11 @@ ffmpeg -i input.mp4 -ss 3 -c copy output.mp4
 ```
 ... -preset ultrafast ...
 ... -preset veryslow ...
+```
+### set quality
+greater numbers lead to less quality and size (constant rate factor):
+```
+... -crf 23 ...
 ```
 ### set lossless H.264:
 ```
