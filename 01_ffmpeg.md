@@ -89,6 +89,10 @@ ffmpeg -i input.mp4 -ss 00:01:00 -to 00:02:05 output.mp4
 //// with start and duration(in seconds):
 ffmpeg -i input.mp4 -ss 00:01:00 -t 100 output.mp4
 ```
+```
+//// from second 3 to end:
+ffmpeg -i input.mp4 -ss 3 -c copy output.mp4
+```
 ### set encoding preset:
 ```
 ... -preset ultrafast ...
