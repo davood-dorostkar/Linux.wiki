@@ -127,7 +127,10 @@ info
 verbose 
 debug
 ```
-
+### Make a video form a list of images
+```sh
+ffmpeg -framerate 10 -pattern_type glob -i '*.png' -c:v libx264 -pix_fmt yuv420p output.mp4
+```
 [reference](https://opensource.com/article/17/6/ffmpeg-convert-media-file-formats)
 
 [reference on presets and encoding](https://trac.ffmpeg.org/wiki/Encode/H.264)
