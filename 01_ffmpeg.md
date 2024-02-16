@@ -131,6 +131,13 @@ debug
 ```sh
 ffmpeg -framerate 10 -pattern_type glob -i '*.png' -c:v libx264 -pix_fmt yuv420p output.mp4
 ```
+### Convert images
+`-q:v 2`: sets the quality of the output JPEG. The value can range from 2 to 31, where 2 is the highest quality and 31 is the lowest.
+```
+ffmpeg -i input.png -q:v 2 output.jpg
+```
+
+
 [reference](https://opensource.com/article/17/6/ffmpeg-convert-media-file-formats)
 
 [reference on presets and encoding](https://trac.ffmpeg.org/wiki/Encode/H.264)
