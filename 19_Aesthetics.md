@@ -11,12 +11,16 @@ sudo apt install git gnome-tweaks gnome-shell-extensions gnome-shell-extension-p
 3. find the extension you want and press the `off` button. it will automatically install it to your system. you may need VPN to do this as well.
 4. Before adding any extension, install the [User Themes](https://extensions.gnome.org/extension/19/user-themes/) extension first.
 
+![](https://github.com/davood-dorostkar/Linux/blob/main/img/extensions.png)
+
 ### Applying icons/themes/cursors, etc
 whenever you install a new item, you should 
 1. go to `tweaks` app
 2. appearance
 3. set whichever item you want in the dropdown menu. 
 >if you cannot find it, close and open tweaks. if still cannot find them, you have put them in the wrong directory. e.g. you should put your themes in the `~/.themes`, and your icons in the `~/.icons` directory.
+
+![](https://github.com/davood-dorostkar/Linux/blob/main/img/tweaks.png)
 
 ## Add Win11 Icons
 1. these icons are great
@@ -97,6 +101,8 @@ sudo apt update && \
 sudo apt-get install -y chrome-gnome-shell conky-all lua5.3 yarn webpack conky-manager2 curl mpd playerctl
 ```
 1. start `conky manager` and enable wichever widget you want (Gotham is a good one), or download a new one from [here](gnome-look.org)
+
+![](https://github.com/davood-dorostkar/Linux/blob/main/img/widget.png)
 
 ## Window Movements
 1. go to `tweaks`
