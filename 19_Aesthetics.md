@@ -51,6 +51,8 @@ cd segoe-ui-linux && ./install.sh && cd ..
 ```
 
 ## Change Taskbar
+0. Disable Gnome taskbar:
+go to extensions and uncheck `Ubuntu Dock`
 1. install package [Blur my Shell](https://extensions.gnome.org/extension/3193/blur-my-shell/) and set these settings:
    - general
      - sigma:10
@@ -107,6 +109,14 @@ sudo apt-get install -y chrome-gnome-shell conky-all lua5.3 yarn webpack conky-m
 ## Window Movements
 1. go to `tweaks`
 2. windows > attach modal dialogs > uncheck
+
+## Reduce Icon Size
+1. go to config file: 
+```
+sudo nano /usr/share/gnome-shell/extensions/ding@rastersoft.com/enums.js
+```
+2. change these variables: `ICON_SIZE` which is the size of icon, and `ICON_WIDTH`, `ICON_HEIGHT` which are the area it takes. usually you need to reduce the last two ones.
+3. change the item you are using (in settings > appearance > desktop icon size). I use `small` in my settings, so I change this one.
 
 ## Add Dropdown Terminal
 1. install it form [here](https://extensions.gnome.org/extension/3780/ddterm/)
