@@ -26,8 +26,7 @@ whenever you install a new item, you should
 1. these icons are great
 ```
 git clone https://github.com/yeyushengfan258/Win11-icon-theme.git && \
-cd Win11-icon-theme && \
-./install.sh && cd ..
+cd Win11-icon-theme && ./install.sh && cd ..
 ```
 2. if it doesnt take effect, go to `tweaks` and enable `Win11` icons.
 3. optional: [this](https://www.gnome-look.org/p/1477945/) is also an alternative icon pack. 
@@ -136,5 +135,3 @@ sudo nano /usr/share/gnome-shell/extensions/ding@rastersoft.com/enums.js
    - opacity: 90%
    - pallete: change the 3rd color(green) to #0EC801
    - panel icon: none
-
-references: [ref1](https://www.youtube.com/watch?v=x7LEHV4LRpU&ab_channel=AFTech), [ref2](https://www.youtube.com/watch?v=tBWyCU1DlIg&ab_channel=LinuxFam)
