@@ -15,9 +15,15 @@ ffmpeg -i 1.mp4 -c copy  -an out.mp4
 ffmpeg -i 1.mp4 -vn out.mp3
 ```
 ### speed up/down:
+speed up video only:
 ```
 ffmpeg -i 1.mp4 -vf "setpts=PTS/10" output.mp4
 ```
+speed up audio only:
+```
+ffmpeg -i input.mp4 -af "atempo=1.1" out.mp4
+```
+you can use both flags together
 ### concat file from file list:
 ```
 ffmpeg -f concat -safe 0 -i list.txt -c copy output.mp4
