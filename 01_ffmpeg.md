@@ -37,10 +37,6 @@ file '/home/davood/Desktop/video/out2.mp4'
 ```
 ffmpeg -hide_banner ...
 ```
-### use cuda:
-```
-ffmpeg -hwaccel cuda ...
-```
 ### just copy audio:
 ```
 ffmpeg -c:a copy ...
@@ -154,6 +150,51 @@ changing size:
 ```
 ffmpeg -i input.png -vf "scale=iw*0.5:ih*0.5" output.jpg
 ```
+## Hardware Acceleration
+use cuda:
+```
+ffmpeg -hwaccel cuda ...
+```
+if it doesn't use 100% GPU, you need to compile ffmpeg yourself:
+```
+mkdir ~/nvidia/ && cd ~/nvidia/
+git clone https://git.videolan.org/git/ffmpeg/nv-codec-headers.git
+```
+```
+cd nv-codec-headers && sudo make install
+```
+```
+cd ~/nvidia/
+git clone https://git.ffmpeg.org/ffmpeg.git ffmpeg/
+```
+```
+sudo apt install build-essential yasm cmake libtool libc6 libc6-dev unzip wget libnuma1 libnuma-dev
+```
+```
+cd ~/nvidia/ffmpeg/
+```
+```
+./configure --enable-nonfree --enable-cuda-nvcc --enable-libnpp --extra-cflags=-I/usr/local/cuda/include --extra-ldflags=-L/usr/local/cuda/lib64 --disable-static --enable-shared
+```
+```
+make -j $(nproc)
+```
+```
+sudo make install
+```
+verify installation:
+```
+ls -l /usr/local/bin/ffmpeg
+type -a ffmpeg
+```
+### Use CUDA:
+```
+ffmpeg -hwaccel cuda -hwaccel_output_format cuda -i input.mp4 -c:v h264_nvenc output1.mp4
+```
+
+[compile ffmpeg from source](https://docs.nvidia.com/video-technologies/video-codec-sdk/12.0/ffmpeg-with-nvidia-gpu/index.html)
+
+[compile ffmpeg from source](https://www.cyberciti.biz/faq/how-to-install-ffmpeg-with-nvidia-gpu-acceleration-on-linux/)
 
 [reference](https://opensource.com/article/17/6/ffmpeg-convert-media-file-formats)
 
