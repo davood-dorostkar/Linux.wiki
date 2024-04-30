@@ -5,6 +5,9 @@ lspci | grep -i nvidia
 ```
 gcc --version
 ```
+```
+nvcc --version
+```
 ### install requirements
 ```
 sudo apt-get install linux-headers-$(uname -r)
@@ -13,6 +16,12 @@ sudo apt-get install linux-headers-$(uname -r)
 ```
 sudo apt-get update
 sudo apt-get install cuda-toolkit
+```
+```
+sudo apt-get install -y cuda-drivers
+```
+```
+sudo apt install nvidia-cuda-toolkit
 ```
 ### install NVIDIA driver
 choose the latest driver:
