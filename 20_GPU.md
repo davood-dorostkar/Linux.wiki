@@ -28,4 +28,4 @@ choose the latest driver:
 ```
 sudo apt-get install cuda-drivers-<latest>
 ```
-references: [cuda](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html)
+references: [cuda](https://docs.nvidia.com/cuda/cuda-installation-guide-linux/index.html) [cuda secondary](https://developer.nvidia.com/cuda-downloads?target_os=Linux&target_arch=x86_64&Distribution=Ubuntu&target_version=22.04&target_type=deb_network)
