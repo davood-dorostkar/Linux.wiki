@@ -187,9 +187,14 @@ verify installation:
 ls -l /usr/local/bin/ffmpeg
 type -a ffmpeg
 ```
-### Use CUDA:
+### Now Use CUDA:
 ```
 ffmpeg -hwaccel cuda -hwaccel_output_format cuda -i input.mp4 -c:v h264_nvenc output1.mp4
+```
+### possible issues:
+if cannot find some shared objects, first find them and then make a symlink for them(in this case the lib is in `/usr/lib/libavdevice.so.61` but the system cannot find it):
+```
+sudo ln -s /usr/lib/libavdevice.so.61 /usr/lib/x86_64-linux-gnu/libavdevice.so.61
 ```
 
 [compile ffmpeg from source](https://docs.nvidia.com/video-technologies/video-codec-sdk/12.0/ffmpeg-with-nvidia-gpu/index.html)
