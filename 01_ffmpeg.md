@@ -151,6 +151,7 @@ changing size:
 ffmpeg -i input.png -vf "scale=iw*0.5:ih*0.5" output.jpg
 ```
 ## Hardware Acceleration
+>when using cuda, setting the framerate (and a little, the bitrates) has critical effect on convert speed
 use cuda:
 ```
 ffmpeg -hwaccel cuda ...
@@ -189,7 +190,7 @@ type -a ffmpeg
 ```
 ### Now Use CUDA:
 ```
-ffmpeg -hwaccel cuda -hwaccel_output_format cuda -i input.mp4 -c:v h264_nvenc output1.mp4
+ffmpeg -hwaccel cuda -hwaccel_output_format cuda -i input.mp4 -c:v h264_nvenc -r 25 output1.mp4
 ```
 ### possible issues:
 if cannot find some shared objects, first find them and then make a symlink for them(in this case the lib is in `/usr/lib/libavdevice.so.61` but the system cannot find it):
