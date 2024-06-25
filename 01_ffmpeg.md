@@ -152,6 +152,9 @@ ffmpeg -i input.png -vf "scale=iw*0.5:ih*0.5" output.jpg
 ```
 ## Hardware Acceleration
 >when using cuda, setting the framerate (and a little, the bitrates) has critical effect on convert speed
+
+>without `-hwaccel cuda` it totally uses CPU. with `-hwaccel cuda`, it uses both GPU and CPU. if you use `-hwaccel_output_format cuda -c:v h264_nvenc` as well, it totally uses GPU.
+
 use cuda:
 ```
 ffmpeg -hwaccel cuda ...
