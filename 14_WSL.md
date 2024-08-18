@@ -19,11 +19,11 @@ wsl -l -v
 ## Start/Stop
 - run in home directory
 ```
-wsl ~
+wsl --cd ~
 ```
 - run as a user
 ```
-wsl -i <user>
+wsl -u <user>
 ```
 - stop a distro
 ```
