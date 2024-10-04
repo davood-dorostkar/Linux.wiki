@@ -16,3 +16,39 @@ tar xvzf <source file>
 ```
 mkdir build && cd build && cmake .. && make -j`nproc` && sudo make install
 ```
+## Auto Latex format
+add this to settings.json (to use `latexindent`:
+```json
+    "latex-workshop.latex.autoBuild.run": "onSave",
+    "latex-workshop.formatting.latex": "latexindent",
+    "latex-workshop.latex.tools": [
+        {
+            "name": "latexindent",
+            "command": "latexindent",
+            "args": [
+                "-w",
+                "-l",
+                "-s",
+                "-m",
+                "-a",
+                "%DOC%"
+            ]
+        },
+    ]
+```
+then install this:
+```sh
+sudo apt install perl cpanminus
+sudo cpanm YAML::Tiny
+```
+check if it is ok:
+```sh
+latexindent --version
+```
+add miktex to PATH if not set yet:
+```sh
+which miktex
+```
+```sh
+echo $PATH
+```
