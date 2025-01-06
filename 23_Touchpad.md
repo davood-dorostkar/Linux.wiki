@@ -1,0 +1,1 @@
+install touch indicator to disable touchpad when mouse is connected: [guide](https://itsfoss.com/disable-touchpad-when-mouse-used/#:~:text=Disable%20touchpad%20when%20mouse%20is%20plugged%20in%20Ubuntu&text=Open%20the%20Preferences%20to%20set,touchpad%20when%20mouse%20plugged%E2%80%9D%20option.)
