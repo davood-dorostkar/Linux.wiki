@@ -122,6 +122,9 @@ sudo nano /usr/share/gnome-shell/extensions/ding@rastersoft.com/enums.js
 2. change these variables: `ICON_SIZE` which is the size of icon, and `ICON_WIDTH`, `ICON_HEIGHT` which are the area it takes. usually you need to reduce the last two ones.
 3. change the item you are using (in settings > appearance > desktop icon size). I use `small` in my settings, so I change this one.
 
+## Safe Remove USB
+use this extension: [link](https://extensions.gnome.org/extension/7/removable-drive-menu/)
+
 ## Add Dropdown Terminal
 1. install it form [here](https://extensions.gnome.org/extension/3780/ddterm/)
 2. good settings are:
