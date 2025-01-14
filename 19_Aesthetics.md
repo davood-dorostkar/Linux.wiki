@@ -45,6 +45,9 @@ A good idea is to use `gradients` or `abstract` wallpapers. you can find some go
 
 I have used [this](https://unsplash.com/photos/a-close-up-of-a-pink-abstract-background---z_uBhtgs4) background. This user has good designs.
 
+
+You can store your background files into `~/.local/share/backgrounds/`
+
 ## Add Segoe Font
 ```
 git clone https://github.com/mrbvrz/segoe-ui-linux.git && \
