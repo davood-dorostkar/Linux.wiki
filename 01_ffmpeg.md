@@ -208,3 +208,73 @@ sudo ln -s /usr/lib/libavdevice.so.61 /usr/lib/x86_64-linux-gnu/libavdevice.so.6
 [reference](https://opensource.com/article/17/6/ffmpeg-convert-media-file-formats)
 
 [reference on presets and encoding](https://trac.ffmpeg.org/wiki/Encode/H.264)
+
+## Watermark Videos
+
+### Script for Text Watermarking (Bash)
+```bash
+#!/bin/bash
+
+# Define input folder, output folder, and watermark text
+input_folder="input_videos"
+output_folder="output_videos"
+watermark_text="Your Watermark Text"
+
+### Create the output folder if it doesn't exist
+mkdir -p "$output_folder"
+
+### Loop through all video files in the input folder
+for video in "$input_folder"/*; do
+  # Get the filename without extension
+  filename=$(basename "$video")
+  output="$output_folder/$filename"
+
+  # Add text watermark using FFmpeg
+  ffmpeg -i "$video" -vf "drawtext=text='$watermark_text':fontcolor=white:fontsize=24:x=10:y=10" -c:v libx264 -crf 23 -preset medium -c:a copy "$output"
+  
+  echo "Processed: $filename -> $output"
+done
+```
+
+### Explanation of FFmpeg Command
+- `-vf "drawtext=...`:
+  - `text='Your Watermark Text'`: The text to display.
+  - `fontcolor=white`: The color of the text. You can use other colors like `black`, `red`, or hex values (`#FFFFFF`).
+  - `fontsize=24`: The size of the text.
+  - `x=10:y=10`: The position of the text.
+    - Top-left: `x=10:y=10`
+    - Top-right: `x=w-tw-10:y=10`
+    - Bottom-left: `x=10:y=h-th-10`
+    - Bottom-right: `x=w-tw-10:y=h-th-10`
+      - `w`: Video width.
+      - `h`: Video height.
+      - `tw`: Text width.
+      - `th`: Text height.
+
+- `-c:v libx264`: Specifies the H.264 video codec.
+- `-crf 23`: Sets video quality (lower is better).
+- `-preset medium`: Balances encoding speed and compression.
+- `-c:a copy`: Copies the audio without re-encoding.
+
+### Install Font for Customization
+If you want to use a specific font:
+1. Install the font:
+   ```bash
+   sudo apt-get install fonts-dejavu-core
+   ```
+   Replace `fonts-dejavu-core` with the desired font package.
+2. Modify the command to specify the font:
+   ```bash
+   -vf "drawtext=text='Your Watermark Text':fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:fontcolor=white:fontsize=24:x=10:y=10"
+   ```
+
+### Save and Run
+1. Save the script as `batch_watermark.sh`.
+2. Make it executable:
+   ```bash
+   chmod +x batch_watermark.sh
+   ```
+3. Run the script:
+   ```bash
+   ./batch_watermark.sh
+   ```
