@@ -267,14 +267,3 @@ If you want to use a specific font:
    ```bash
    -vf "drawtext=text='Your Watermark Text':fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:fontcolor=white:fontsize=24:x=10:y=10"
    ```
-
-### Save and Run
-1. Save the script as `batch_watermark.sh`.
-2. Make it executable:
-   ```bash
-   chmod +x batch_watermark.sh
-   ```
-3. Run the script:
-   ```bash
-   ./batch_watermark.sh
-   ```
