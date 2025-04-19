@@ -267,3 +267,9 @@ If you want to use a specific font:
    ```bash
    -vf "drawtext=text='Your Watermark Text':fontfile=/usr/share/fonts/truetype/dejavu/DejaVuSans-Bold.ttf:fontcolor=white:fontsize=24:x=10:y=10"
    ```
+
+### Audio
+convert to mp3 and also decrease the size (-qscale:a (or -q:a): VBR quality level (0 = best, 9 = worst). Try 5 as a balance.)
+```bash
+ffmpeg -i input.wav -codec:a libmp3lame -qscale:a 5 output.mp3
+```
