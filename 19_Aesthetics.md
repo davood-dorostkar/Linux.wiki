@@ -159,4 +159,4 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/ohmybash/oh-my-bash/mast
 
 result:
 
-![](/img/terminal-theme.png)
+![](https://github.com/davood-dorostkar/Linux/blob/main/img/terminal-theme.png)
