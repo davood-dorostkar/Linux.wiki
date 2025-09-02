@@ -143,3 +143,20 @@ use this extension: [link](https://extensions.gnome.org/extension/7/removable-dr
    - opacity: 90%
    - pallete: change the 3rd color(green) to #0EC801
    - panel icon: none
+
+## Install Terminal Theme
+- install `powerline` fonts:
+```
+sudo apt-get install fonts-powerline
+```
+- install `oh my bash`:
+```
+bash -c "$(curl -fsSL https://raw.githubusercontent.com/ohmybash/oh-my-bash/master/tools/install.sh)"
+```
+- select the theme of your choice from [here](https://github.com/ohmybash/oh-my-bash/wiki/Themes). I prefer `agnoster`.
+- open your terminal `preferences` and select a `powerline` font. I prefer `Roboto mono light for powerline` at 14.
+- open `~/.bashrc` and put your theme in this line `OSH_THEME="agnoster"`
+
+result:
+
+![](/img/terminal-theme.png)
