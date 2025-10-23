@@ -156,7 +156,24 @@ bash -c "$(curl -fsSL https://raw.githubusercontent.com/ohmybash/oh-my-bash/mast
 - select the theme of your choice from [here](https://github.com/ohmybash/oh-my-bash/wiki/Themes). I prefer `agnoster`.
 - open your terminal `preferences` and select a `powerline` font. I prefer `Roboto mono light for powerline` at 14.
 - open `~/.bashrc` and put your theme in this line `OSH_THEME="agnoster"`
+- make some customizations in bashrc:
+```sh
+# enable these:
+OMB_CASE_SENSITIVE="true"
+DISABLE_AUTO_UPDATE="true"
+ENABLE_CORRECTION="true"
+completions=(
+  git
+  composer
+  ssh
+  docker
+)
 
+
+# add these:
+alias python="python3"
+export LESS='-FRX'
+```
 result:
 
 ![](https://github.com/davood-dorostkar/Linux/blob/main/img/terminal-theme.png)
