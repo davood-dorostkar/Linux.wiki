@@ -2,7 +2,7 @@
 ### Install Base Packages
 two important apps you need are `gnome tweaks` and `extensions manager`.
 ```
-sudo apt install git gnome-tweaks gnome-shell-extensions gnome-shell-extension-prefs
+sudo apt install git gnome-tweaks gnome-shell-extensions gnome-shell-extension-manager gnome-shell-extension-prefs
 ```
 
 ### Extensions
