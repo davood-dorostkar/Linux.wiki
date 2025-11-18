@@ -24,14 +24,25 @@ df -h
 ```
 ### GUI apps
 ```
-sudo apt install htop
-htop
+sudo apt install bashtop
 ```
+### GPU
 ```
-sudo apt install python3-pip
-sudo pip3 install bpytop
-bpytop
+sudo apt update
+sudo apt install cmake build-essential git libncurses5-dev libncursesw5-dev libdrm-dev pkg-config libudev-dev libsystemd-dev
+git clone https://github.com/Syllo/nvtop.git
+cd nvtop
+mkdir build && cd build
+
+cmake .. \
+  -DBUILD_NVIDIA=ON \
+  -DBUILD_AMD=OFF \
+  -DBUILD_INTEL=OFF
+make -j$(nproc)
+sudo make install
+nvtop --version
 ```
+
 ## Temp Monitor
 ### CPU 
 install:
