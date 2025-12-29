@@ -1,11 +1,10 @@
-## Prerequisites
-### Install Base Packages
+## Install Base Packages
 two important apps you need are `gnome tweaks` and `extensions manager`.
 ```
 sudo apt install git gnome-tweaks gnome-shell-extensions gnome-shell-extension-manager gnome-shell-extension-prefs
 ```
 
-### Extensions
+## Extensions
 1. after you install the `extensions` app, you can manage them all in it. 
 2. to add a new extension you can go to [extensions website](https://extensions.gnome.org/), 
 3. find the extension you want and press the `off` button. it will automatically install it to your system. you may need VPN to do this as well.
