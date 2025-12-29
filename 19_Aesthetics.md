@@ -13,7 +13,7 @@ sudo apt install git gnome-tweaks gnome-shell-extensions gnome-shell-extension-m
 
 ![](https://github.com/davood-dorostkar/Linux/blob/main/img/extensions.png)
 
-### Applying icons/themes/cursors, etc
+## Applying icons/themes/cursors, etc
 whenever you install a new item, you should 
 1. go to `tweaks` app
 2. appearance
@@ -22,7 +22,7 @@ whenever you install a new item, you should
 
 ![](https://github.com/davood-dorostkar/Linux/blob/main/img/tweaks.png)
 
-## Add Win11 Icons
+### Add Win11 Icons
 1. these icons are great
 ```
 git clone https://github.com/yeyushengfan258/Win11-icon-theme.git && \
@@ -31,7 +31,7 @@ cd Win11-icon-theme && ./install.sh && cd ..
 2. if it doesnt take effect, go to `tweaks` and enable `Win11` icons.
 3. optional: [this](https://www.gnome-look.org/p/1477945/) is also an alternative icon pack. 
 
-## Add Fluent Theme
+### Add Fluent Theme
 1. this theme is great
 ```
 git clone https://github.com/vinceliuice/Fluent-gtk-theme.git && \
@@ -40,7 +40,7 @@ cd Fluent-gtk-theme && ./install.sh && cd ..
 2. if it doesnt take effect, go to `tweaks` and enable `Fluent` theme.
 3. optional: [this](https://www.gnome-look.org/p/1598493) is also an alternative theme. 
 
-## Add wallpapers
+### Add wallpapers
 A good idea is to use `gradients` or `abstract` wallpapers. you can find some good ones [here](https://www.pexels.com/@codioful/) or [here](https://unsplash.com/)
 
 I have used [this](https://unsplash.com/photos/a-close-up-of-a-pink-abstract-background---z_uBhtgs4) background. This user has good designs.
@@ -48,44 +48,30 @@ I have used [this](https://unsplash.com/photos/a-close-up-of-a-pink-abstract-bac
 
 You can store your background files into `~/.local/share/backgrounds/`
 
-## Add Segoe Font
+### Add Segoe Font
 ```
 git clone https://github.com/mrbvrz/segoe-ui-linux.git && \
 cd segoe-ui-linux && ./install.sh && cd ..
 ```
 
 ## Change Taskbar
-0. Disable Gnome taskbar:
-go to extensions and uncheck `Ubuntu Dock`
-1. install package [Blur my Shell](https://extensions.gnome.org/extension/3193/blur-my-shell/) and set these settings:
+1. **Disable Gnome taskbar:**
+go to extensions and uncheck `Ubuntu Dock`. Also go to `settings > Ubuntu Desktop`, and disable `Dock` 
+2. install extension [Dash to Panel](https://extensions.gnome.org/extension/1160/dash-to-panel/), go to its `settings > about` and import this [config](https://github.com/davood-dorostkar/Linux/blob/main/dash-to-panel).
+3. install extension [Date Menu Formatter](https://extensions.gnome.org/extension/4655/date-menu-formatter/) and set these settings:
+   - pattern: hh : mm aa\ndd/MM/yyyy
+   - size: 10
+
+### Optional:
+4. install package [Blur my Shell](https://extensions.gnome.org/extension/3193/blur-my-shell/) and set these settings:
    - general
      - sigma:10
      - brightness: 1.0
    - enable all blurs in all parts
-2. install package [Frippery Applications Menu](https://extensions.gnome.org/extension/13/applications-menu/) and set these settings:
+5. install package [Frippery Applications Menu](https://extensions.gnome.org/extension/13/applications-menu/) and set these settings:
    - icon: uncheck
-3. install package [Dash to Panel](https://extensions.gnome.org/extension/1160/dash-to-panel/) and set these settings:
-   - position
-     - panel thickness: 42
-     - show applications button: disable
-     - activities: disable
-     - move other parts accordingly as you wish
-   - style
-     - margin: 0
-     - padding: 4
-     - animate hovering
-     - focused: metro
-     - unfocused: dashes
-     - override opacity
-     - opacity: 40%
-   - fine-tune
-     - font: 14
-     - pading: 4
-     - animate: all on
-4. install package [Date Menu Formatter](https://extensions.gnome.org/extension/4655/date-menu-formatter/) and set these settings:
-   - pattern: hh : mm aa\ndd/MM/yyyy
-   - size: 10
-5. install package [Media Controls](https://extensions.gnome.org/extension/4470/media-controls/) and set these settings:
+
+6. install package [Media Controls](https://extensions.gnome.org/extension/4470/media-controls/) and set these settings:
    - visibility 
      - title, seek, sources: uncheck
    - position
@@ -93,22 +79,11 @@ go to extensions and uncheck `Ubuntu Dock`
      - index: 1
    - other
      - left click: open track info
-6. (optional, if you want to make it much like win11) install package [ArcMenu](https://extensions.gnome.org/extension/3628/arcmenu/) and set these settings:
+7. if you want to make it much like win11, install package [ArcMenu](https://extensions.gnome.org/extension/3628/arcmenu/) and set these settings:
    - menu
      - menu layout: modern/11
    - menu button
      - choose: select win11 icon file
-
-## Add Desktop Widget
-1. install packages
-```
-sudo add-apt-repository ppa:teejee2008/foss && \
-sudo apt update && \
-sudo apt-get install -y chrome-gnome-shell conky-all lua5.3 yarn webpack conky-manager2 curl mpd playerctl
-```
-1. start `conky manager` and enable wichever widget you want (Gotham is a good one), or download a new one from [here](gnome-look.org)
-
-![](https://github.com/davood-dorostkar/Linux/blob/main/img/widget.png)
 
 ## Window Movements
 1. go to `tweaks`
@@ -177,3 +152,14 @@ export LESS='-FRX'
 result:
 
 ![](https://github.com/davood-dorostkar/Linux/blob/main/img/terminal-theme.png)
+
+## Add Desktop Widget
+1. install packages
+```
+sudo add-apt-repository ppa:teejee2008/foss && \
+sudo apt update && \
+sudo apt-get install -y chrome-gnome-shell conky-all lua5.3 yarn webpack conky-manager2 curl mpd playerctl
+```
+1. start `conky manager` and enable wichever widget you want (Gotham is a good one), or download a new one from [here](gnome-look.org)
+
+![](https://github.com/davood-dorostkar/Linux/blob/main/img/widget.png)
