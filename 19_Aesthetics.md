@@ -84,6 +84,10 @@ go to extensions and uncheck `Ubuntu Dock`. Also go to `settings > Ubuntu Deskto
    - menu button
      - choose: select win11 icon file
 
+## Add Trash to Desktop
+```sh
+gsettings set org.gnome.shell.extensions.ding show-trash true
+```
 ## Window Movements
 1. go to `tweaks`
 2. windows > attach modal dialogs > uncheck
